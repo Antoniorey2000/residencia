@@ -1,0 +1,62 @@
+Flutter crash report.
+Please report a bug at https://github.com/flutter/flutter/issues.
+
+## command
+
+flutter run -d chrome
+
+## exception
+
+DartDevelopmentServiceException: DartDevelopmentServiceException: WebSocketChannelException: WebSocketException: Connection to 'http://127.0.0.1:56220/1zORynhw76Y=/ws#' was not upgraded to websocket
+
+```
+```
+
+## flutter doctor
+
+```
+[32m[✓][39m Flutter (Channel stable, 3.41.9, on Microsoft Windows [Versi¢n 10.0.26200.8457], locale
+    es-MX) [3.9s]
+    [32m•[39m Flutter version 3.41.9 on channel stable at C:\flutter
+    [32m•[39m Upstream repository https://github.com/flutter/flutter.git
+    [32m•[39m Framework revision 00b0c91f06 (4 weeks ago), 2026-04-29 10:03:19 -0700
+    [32m•[39m Engine revision 42d3d75a56
+    [32m•[39m Dart version 3.11.5
+    [32m•[39m DevTools version 2.54.2
+    [32m•[39m Feature flags: enable-web, enable-linux-desktop, enable-macos-desktop,
+      enable-windows-desktop, enable-android, enable-ios, cli-animations,
+      enable-native-assets, omit-legacy-version-file, enable-lldb-debugging,
+      enable-uiscene-migration
+
+[32m[✓][39m Windows Version (11 Home Single Language 64-bit, 25H2, 2009) [12.6s]
+
+[33m[!][39m Android toolchain - develop for Android devices (Android SDK version 36.1.0) [8.8s]
+    [32m•[39m Android SDK at C:\Users\Antoniorey2000\AppData\Local\Android\sdk
+    [32m•[39m Emulator version 36.3.10.0 (build_id 14472402) (CL:N/A)
+    [32m•[39m Platform android-36.1, build-tools 36.1.0
+    [31m✗[39m Android SDK file not found: adb.
+    [32m•[39m Try re-installing or updating your Android SDK,
+      visit https://flutter.dev/to/windows-android-setup for detailed instructions.
+
+[32m[✓][39m Chrome - develop for the web [2.1s]
+    [32m•[39m Chrome at C:\Program Files\Google\Chrome\Application\chrome.exe
+
+[32m[✓][39m Visual Studio - develop Windows apps (Visual Studio Community 2026 Insiders
+    [11426.168]) [2.1s]
+    [32m•[39m Visual Studio at C:\Program Files\Microsoft Visual Studio\18\Insiders
+    [32m•[39m Visual Studio Community 2026 version 18.3.11426.168
+    [32m•[39m The current Visual Studio installation is a pre-release version. It may not be
+      supported by Flutter yet.
+    [32m•[39m Windows 10 SDK version 10.0.26100.0
+
+[32m[✓][39m Connected device (3 available) [107ms]
+    [32m•[39m Windows (desktop) • windows • windows-x64    • Microsoft Windows [Versi¢n
+      10.0.26200.8457]
+    [32m•[39m Chrome (web)      • chrome  • web-javascript • Google Chrome 148.0.7778.179
+    [32m•[39m Edge (web)        • edge    • web-javascript • Microsoft Edge 148.0.3967.70
+
+[32m[✓][39m Network resources [6.8s]
+    [32m•[39m All expected network resources are available.
+
+[33m![39m Doctor found issues in 1 category.
+```
